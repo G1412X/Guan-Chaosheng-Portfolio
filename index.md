@@ -42,7 +42,7 @@ As the Team Coordinator and Project Tracker, my job was to own the project plan.
 
 👉 **[View the Interactive AQI Dashboard](./dashboard/PRD_AQI_dashboard.html)**
 
-👉 **[Read the Final Report (PDF)](./report/CISC7204-Class_E-Team_05-FinalReport.pdf)**
+👉 **[Read the Final Report (PDF)](./report/cisc7204-Class_E-Team_05-FinalReport.pdf)**
 
 ---
 
