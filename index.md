@@ -40,7 +40,7 @@ The study uses ERA5 reanalysis data (where precipitation is the weakest validate
 **My Contribution:**
 As the Team Coordinator and Project Tracker, my job was to own the project plan. I organized our weekly meetings, prepared the agendas, maintained the task board, and kept the risk log. I ensured that everyone was focused on our agreed goals and that our deliverables met the timeline. In Week 4, I helped our reporter assemble the final report and ensured all charts and references were finalized.
 
-👉 **[View the Interactive AQI Dashboard](./dashboard/CISC7204-Team05-AQI-Dashboard.html)**
+👉 **[View the Interactive AQI Dashboard](./dashboard/PRD_AQI_dashboard.html)**
 
 👉 **[Read the Final Report (PDF)](./report/CISC7204-Class_E-Team_05-FinalReport.pdf)**
 
@@ -50,4 +50,4 @@ As the Team Coordinator and Project Tracker, my job was to own the project plan.
 Building this portfolio demonstrates my ability to handle a complete data science pipeline: from data acquisition and cleaning to advanced statistical modeling and interactive visualization. It highlights my capacity to translate complex regression results into actionable environmental insights. Moving forward, I plan to improve my portfolio by integrating machine learning models (like Random Forest or XGBoost) to forecast AQI and incorporating more dynamic web scraping scripts.
 
 ---
-*Source code and data processing scripts are available on [GitHub](https://github.com/G1412X/prd-aqi-portfolio).*
+*Source code and data processing scripts are available on [GitHub](https://github.com/G1412X/Guan-Chaosheng-Portfolio).*
